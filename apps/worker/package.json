@@ -21,14 +21,14 @@
     "storage:check": "node scripts/check-storage.mjs"
   },
   "devDependencies": {
-    "@cloudflare/vitest-plugin": "^1.9.0",
+    "@cloudflare/vitest-plugin": "^1.10.0",
     "drizzle-orm": "^0.45.4",
-    "wrangler": "^4.166.0"
+    "wrangler": "^4.169.0"
   },
   "dependencies": {
     "@clinic/db": "workspace:*",
     "@clinic/shared": "workspace:*",
     "aws4fetch": "^1.0.20",
-    "hono": "^4.13.19"
+    "hono": "^4.13.23"
   }
 }
