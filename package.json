@@ -25,11 +25,11 @@
     "backup:dry-run": "BACKUP_DRY_RUN=1 bash scripts/backup/run.sh"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
-    "eslint": "^10.15.0",
-    "prettier": "^3.10.1",
+    "@playwright/test": "^1.65.2",
+    "eslint": "^10.16.0",
+    "prettier": "^3.10.2",
     "typescript": "~6.0.3",
-    "typescript-eslint": "^8.73.0",
-    "vitest": "^5.1.1"
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
   }
 }
